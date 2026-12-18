@@ -81,6 +81,27 @@ I am a Software Engineer and Python Developer focused on designing, developing, 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+## 🏗️ Engineering Domains
+
+| Domain | Areas of Focus |
+|---|---|
+| Software Engineering | Application Architecture, System Design, OOP |
+| Backend Engineering | APIs, Server-side Logic, Authentication |
+| Full-Stack Development | Frontend, Backend, Database Integration |
+| Artificial Intelligence | Machine Learning, Computer Vision, AI Agents |
+| Data Engineering | Database Design, Data Processing, SQL |
+| Web Engineering | Modern Web Applications, Responsive Interfaces |
+| Automation | Workflow Automation, Intelligent Systems |
+
+## 💡 What I Build
+
+- Full-stack web applications
+- AI-powered software solutions
+- Backend systems and REST APIs
+- Multi-user platforms and management systems
+- Database-driven applications
+- Business automation solutions
+
 ## 🌟 Featured Projects
 
 Explore my six pinned repositories to see selected projects across Python, web development and software applications.
