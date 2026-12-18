@@ -108,9 +108,17 @@ Explore my six pinned repositories to see selected projects across Python, web d
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [@aasiyahsyed](https://github.com/aasiyahsyed)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aasiyah-ali-syed-370754411/)
-- **Portfolio:** [Visit my portfolio](https://aasiyah-syed-portfolio.vercel.app/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aasiyah-ali-syed-175611426/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://portfolio-website-gl1x.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/aasiyahsyed">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ## 📊 GitHub Statistics
 
