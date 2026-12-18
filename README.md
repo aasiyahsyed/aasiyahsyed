@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Aasiyah%20Ali%20Syed&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Python%20%7C%20AI%20%26%20Full-Stack&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Aasiyah%20Ali%20Syed&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Aasiyah Ali Syed"/>
 </p>
+
+
 # 👋 Hello, I'm Aasiyah Ali Syed
 
 ### Software Developer | Python | AI & Machine Learning | Full-Stack Development
