@@ -56,9 +56,11 @@ Explore my six pinned repositories to see selected projects across Python, web d
   <img src="https://komarev.com/ghpvc/?username=aasiyahsyed&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=120&section=footer" width="100%" alt="Footer"/>
-</p>
+
 ---
 
 ### Building • Learning • Innovating
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=120&section=footer" width="100%" alt="Footer"/>
+</p>
