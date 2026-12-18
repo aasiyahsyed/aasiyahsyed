@@ -9,23 +9,51 @@
 
 I build practical software solutions, explore emerging technologies, and enjoy turning ideas into functional applications.
 
-## 🚀 About Me
+## 👩‍💻 About Me
 
-- 💻 Software Developer passionate about building useful applications.
-- 🐍 Focused on Python and backend development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌐 Interested in Full-Stack and Web Development.
-- 🗄️ Interested in databases, APIs and software architecture.
-- 📈 Always improving through practical projects and continuous learning.
+I am a Software Engineer and Python Developer focused on designing, developing, and building practical software solutions.
 
-## 🛠️ Tech Stack
+- 🏗️ Developing scalable software applications and backend systems.
+- 🐍 Building with Python and exploring advanced programming concepts.
+- 🤖 Exploring AI, Machine Learning and intelligent automation.
+- 🌐 Developing full-stack web applications and API-driven systems.
+- 🗄️ Working with database design, data management and system integration.
+- ⚙️ Interested in software architecture, engineering principles and system design.
+- 🚀 Continuously expanding my technical knowledge through real-world projects.
 
+## 🛠️ Technical Expertise
+
+### 💻 Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### ⚙️ Backend & Software Engineering
+- Backend Development & REST API Design
+- Database Design & Management
+- Authentication & Authorization
+- CRUD Operations & Business Logic
+- Software Architecture & System Design
+- Full-Stack Application Development
+
+### 🤖 AI & Intelligent Systems
+- Artificial Intelligence & Machine Learning
+- AI-Powered Application Development
+- Automation & Intelligent Workflows
+- Data Processing & Analysis
+
+### 🌐 Web & Application Development
+- Responsive Web Development
+- Frontend & Backend Integration
+- Multi-User Applications
+- API & Third-Party Service Integration
+
+### 🔧 Developer Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 🌟 Featured Projects
 
