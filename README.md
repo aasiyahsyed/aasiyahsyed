@@ -59,8 +59,6 @@ Explore my six pinned repositories to see selected projects across Python, web d
 
 ---
 
-### Building • Learning • Innovating
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=120&section=footer" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=150&section=footer&text=Building%20%E2%80%A2%20Learning%20%E2%80%A2%20Innovating&fontSize=22&fontColor=ffffff&fontAlignY=65" width="100%" alt="Building • Learning • Innovating"/>
 </p>
