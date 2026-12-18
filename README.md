@@ -30,7 +30,7 @@ Explore my six pinned repositories to see selected projects across Python, web d
 
 - **GitHub:** [@aasiyahsyed](https://github.com/aasiyahsyed)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aasiyah-ali-syed-370754411/)
-- **Portfolio:** [Visit my portfolio](https://portfolio-website-gl1x.vercel.app/)
+- **Portfolio:** [Visit my portfolio](https://aasiyah-syed-portfolio.vercel.app/)
 
 ## 📊 GitHub Statistics
 
