@@ -32,6 +32,12 @@ Explore my six pinned repositories to see selected projects across Python, web d
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/aasiyah-ali-syed-370754411/)
 - **Portfolio:** [Visit my portfolio](https://portfolio-website-gl1x.vercel.app/)
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aasiyahsyed&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasiyahsyed&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 ---
 
 ### Building • Learning • Innovating
