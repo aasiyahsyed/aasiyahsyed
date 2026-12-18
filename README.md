@@ -21,34 +21,41 @@ I am a Software Engineer and Python Developer focused on designing, developing, 
 - ⚙️ Interested in software architecture, engineering principles and system design.
 - 🚀 Continuously expanding my technical knowledge through real-world projects.
 
-## 🛠️ Technical Expertise
+## 🛠️ Technical Stack & Engineering
 
 ### 💻 Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### ⚙️ Backend & Software Engineering
-- Backend Development & REST API Design
+### ⚙️ Frameworks & Runtime Environments
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+### 🧠 AI & Intelligent Systems
+- Artificial Intelligence & Machine Learning
+- AI Application Development
+- Computer Vision
+- AI Agents & Automation
+- Intelligent Workflows
+
+### 🏗️ Software & Backend Engineering
+- Full-Stack Application Development
+- REST API Development & Integration
+- Backend Architecture
 - Database Design & Management
 - Authentication & Authorization
-- CRUD Operations & Business Logic
-- Software Architecture & System Design
-- Full-Stack Application Development
+- System Design & Business Logic
 
-### 🤖 AI & Intelligent Systems
-- Artificial Intelligence & Machine Learning
-- AI-Powered Application Development
-- Automation & Intelligent Workflows
-- Data Processing & Analysis
-
-### 🌐 Web & Application Development
-- Responsive Web Development
-- Frontend & Backend Integration
-- Multi-User Applications
-- API & Third-Party Service Integration
+### 🔧 Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### 🔧 Developer Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
